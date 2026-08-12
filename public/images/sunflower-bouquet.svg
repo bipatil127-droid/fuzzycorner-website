@@ -1,0 +1,58 @@
+<svg viewBox="0 0 480 480" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration of a sunflower bouquet wrapped in kraft paper">
+  <rect width="480" height="480" rx="28" fill="#F3EADA"/>
+  <g transform="translate(240,300)">
+    <path d="M-95 30 L0 190 L95 30 Q0 70 -95 30Z" fill="#C9A876"/>
+    <path d="M-70 35 L0 175 L70 35" fill="none" stroke="#8A6A38" stroke-width="1.5" opacity="0.5"/>
+    <path d="M-14 150 q14 30 28 0 l4 30 q-18 20 -36 0Z" fill="#3B2A20"/>
+    <g stroke="#5C7A4A" stroke-width="4" stroke-linecap="round">
+      <line x1="-30" y1="20" x2="-6" y2="-60"/>
+      <line x1="0" y1="10" x2="2" y2="-90"/>
+      <line x1="30" y1="20" x2="14" y2="-58"/>
+    </g>
+    <g>
+      <circle cx="-6" cy="-70" r="26" fill="none"/>
+      <g transform="translate(-6,-70)">
+        <g>
+          <ellipse cx="0" cy="-30" rx="9" ry="20" fill="#E8B93A"/>
+          <ellipse cx="21" cy="-21" rx="9" ry="20" fill="#E8B93A" transform="rotate(45 21 -21)"/>
+          <ellipse cx="30" cy="0" rx="9" ry="20" fill="#E8B93A" transform="rotate(90 30 0)"/>
+          <ellipse cx="21" cy="21" rx="9" ry="20" fill="#E8B93A" transform="rotate(135 21 21)"/>
+          <ellipse cx="0" cy="30" rx="9" ry="20" fill="#E8B93A" transform="rotate(180 0 30)"/>
+          <ellipse cx="-21" cy="21" rx="9" ry="20" fill="#E8B93A" transform="rotate(225 -21 21)"/>
+          <ellipse cx="-30" cy="0" rx="9" ry="20" fill="#E8B93A" transform="rotate(270 -30 0)"/>
+          <ellipse cx="-21" cy="-21" rx="9" ry="20" fill="#E8B93A" transform="rotate(315 -21 -21)"/>
+        </g>
+        <circle r="15" fill="#6B4A2A"/>
+        <circle r="15" fill="url(#seed)" opacity="0.4"/>
+      </g>
+      <g transform="translate(2,-100) scale(0.8)">
+        <g>
+          <ellipse cx="0" cy="-30" rx="9" ry="20" fill="#EFC44D"/>
+          <ellipse cx="21" cy="-21" rx="9" ry="20" fill="#EFC44D" transform="rotate(45 21 -21)"/>
+          <ellipse cx="30" cy="0" rx="9" ry="20" fill="#EFC44D" transform="rotate(90 30 0)"/>
+          <ellipse cx="21" cy="21" rx="9" ry="20" fill="#EFC44D" transform="rotate(135 21 21)"/>
+          <ellipse cx="0" cy="30" rx="9" ry="20" fill="#EFC44D" transform="rotate(180 0 30)"/>
+          <ellipse cx="-21" cy="21" rx="9" ry="20" fill="#EFC44D" transform="rotate(225 -21 21)"/>
+          <ellipse cx="-30" cy="0" rx="9" ry="20" fill="#EFC44D" transform="rotate(270 -30 0)"/>
+          <ellipse cx="-21" cy="-21" rx="9" ry="20" fill="#EFC44D" transform="rotate(315 -21 -21)"/>
+        </g>
+        <circle r="15" fill="#6B4A2A"/>
+      </g>
+      <g transform="translate(14,-58) scale(0.75)">
+        <g>
+          <ellipse cx="0" cy="-30" rx="9" ry="20" fill="#E8B93A"/>
+          <ellipse cx="21" cy="-21" rx="9" ry="20" fill="#E8B93A" transform="rotate(45 21 -21)"/>
+          <ellipse cx="30" cy="0" rx="9" ry="20" fill="#E8B93A" transform="rotate(90 30 0)"/>
+          <ellipse cx="21" cy="21" rx="9" ry="20" fill="#E8B93A" transform="rotate(135 21 21)"/>
+          <ellipse cx="0" cy="30" rx="9" ry="20" fill="#E8B93A" transform="rotate(180 0 30)"/>
+          <ellipse cx="-21" cy="21" rx="9" ry="20" fill="#E8B93A" transform="rotate(225 -21 21)"/>
+          <ellipse cx="-30" cy="0" rx="9" ry="20" fill="#E8B93A" transform="rotate(270 -30 0)"/>
+          <ellipse cx="-21" cy="-21" rx="9" ry="20" fill="#E8B93A" transform="rotate(315 -21 -21)"/>
+        </g>
+        <circle r="15" fill="#6B4A2A"/>
+      </g>
+    </g>
+    <path d="M-40 -40 q-16 -8 -12 -26" fill="none" stroke="#5C7A4A" stroke-width="4" stroke-linecap="round"/>
+    <path d="M35 -35 q16 -8 10 -26" fill="none" stroke="#5C7A4A" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</svg>

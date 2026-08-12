@@ -1,0 +1,35 @@
+<svg viewBox="0 0 480 480" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration of a pink lily bouquet wrapped in paper">
+  <rect width="480" height="480" rx="28" fill="#F3EADA"/>
+  <g transform="translate(240,300)">
+    <path d="M-95 30 L0 190 L95 30 Q0 70 -95 30Z" fill="#7A6350"/>
+    <path d="M-70 35 L0 175 L70 35" fill="none" stroke="#5C4534" stroke-width="1.5" opacity="0.4"/>
+    <path d="M-14 150 q14 30 28 0 l4 30 q-18 20 -36 0Z" fill="#E2D3B4"/>
+    <g stroke="#6B8A6B" stroke-width="3" stroke-linecap="round">
+      <line x1="-30" y1="20" x2="-14" y2="-55"/>
+      <line x1="0" y1="10" x2="4" y2="-90"/>
+      <line x1="30" y1="20" x2="18" y2="-52"/>
+    </g>
+    <g fill="#E9A6B0">
+      <g transform="translate(-14,-64) rotate(-10)">
+        <path d="M0 0 C-20 -10 -26 -34 -8 -46 C-2 -40 0 -30 0 -20 C0 -30 2 -40 8 -46 C26 -34 20 -10 0 0Z"/>
+        <path d="M0 0 C-14 -6 -18 -24 -4 -34 C0 -30 0 -22 0 -14 C0 -22 0 -30 4 -34 C18 -24 14 -6 0 0Z" fill="#D97C89" transform="rotate(60)"/>
+        <path d="M0 0 C-14 -6 -18 -24 -4 -34 C0 -30 0 -22 0 -14 C0 -22 0 -30 4 -34 C18 -24 14 -6 0 0Z" fill="#D97C89" transform="rotate(-60)"/>
+        <circle r="4" fill="#7A2331"/>
+      </g>
+      <g transform="translate(4,-100) rotate(6) scale(1.05)">
+        <path d="M0 0 C-20 -10 -26 -34 -8 -46 C-2 -40 0 -30 0 -20 C0 -30 2 -40 8 -46 C26 -34 20 -10 0 0Z"/>
+        <path d="M0 0 C-14 -6 -18 -24 -4 -34 C0 -30 0 -22 0 -14 C0 -22 0 -30 4 -34 C18 -24 14 -6 0 0Z" fill="#D97C89" transform="rotate(60)"/>
+        <path d="M0 0 C-14 -6 -18 -24 -4 -34 C0 -30 0 -22 0 -14 C0 -22 0 -30 4 -34 C18 -24 14 -6 0 0Z" fill="#D97C89" transform="rotate(-60)"/>
+        <circle r="4" fill="#7A2331"/>
+      </g>
+      <g transform="translate(18,-58) rotate(16) scale(0.9)">
+        <path d="M0 0 C-20 -10 -26 -34 -8 -46 C-2 -40 0 -30 0 -20 C0 -30 2 -40 8 -46 C26 -34 20 -10 0 0Z"/>
+        <path d="M0 0 C-14 -6 -18 -24 -4 -34 C0 -30 0 -22 0 -14 C0 -22 0 -30 4 -34 C18 -24 14 -6 0 0Z" fill="#D97C89" transform="rotate(60)"/>
+        <path d="M0 0 C-14 -6 -18 -24 -4 -34 C0 -30 0 -22 0 -14 C0 -22 0 -30 4 -34 C18 -24 14 -6 0 0Z" fill="#D97C89" transform="rotate(-60)"/>
+        <circle r="4" fill="#7A2331"/>
+      </g>
+    </g>
+    <path d="M-36 -42 q-16 -6 -12 -24" fill="none" stroke="#6B8A6B" stroke-width="3" stroke-linecap="round"/>
+    <path d="M32 -34 q14 -6 10 -24" fill="none" stroke="#6B8A6B" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>

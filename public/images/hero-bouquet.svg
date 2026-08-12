@@ -1,0 +1,71 @@
+<svg viewBox="0 0 700 700" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration of an elegant mixed rose and lily bouquet, FuzzyCorner's signature arrangement">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="38%" r="60%">
+      <stop offset="0%" stop-color="#F3EADA"/>
+      <stop offset="100%" stop-color="#F3EADA" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle cx="350" cy="300" r="320" fill="url(#glow)"/>
+  <g opacity="0.35" stroke="#A9834B" stroke-width="1.4" fill="none">
+    <path d="M60 90 Q110 40 165 85 Q140 100 60 90Z"/>
+    <path d="M620 610 Q570 660 515 615 Q540 600 620 610Z"/>
+    <circle cx="620" cy="90" r="3" fill="#A9834B" stroke="none"/>
+    <circle cx="80" cy="600" r="3" fill="#A9834B" stroke="none"/>
+  </g>
+  <g transform="translate(350,430)">
+    <path d="M-150 40 L0 300 L150 40 Q0 100 -150 40Z" fill="#231C18"/>
+    <path d="M-150 40 L0 300 L150 40" stroke="#000" stroke-opacity="0.2" stroke-width="2" fill="none"/>
+    <path d="M-24 250 q24 44 48 0 l6 46 q-30 30 -60 0Z" fill="#7A2331"/>
+    <path d="M-24 250 q24 44 48 0" fill="none" stroke="#571622" stroke-width="1"/>
+
+    <g stroke="#5C4534" stroke-width="4" stroke-linecap="round">
+      <line x1="-60" y1="30" x2="-16" y2="-110"/>
+      <line x1="0" y1="10" x2="6" y2="-150"/>
+      <line x1="60" y1="30" x2="24" y2="-108"/>
+      <line x1="-30" y1="20" x2="-46" y2="-80"/>
+      <line x1="34" y1="20" x2="52" y2="-82"/>
+    </g>
+
+    <g stroke="#6B8A6B" stroke-width="3.5" stroke-linecap="round">
+      <line x1="-80" y1="35" x2="-90" y2="-30"/>
+      <line x1="82" y1="35" x2="94" y2="-28"/>
+    </g>
+    <g fill="#E9A6B0">
+      <g transform="translate(-90,-42)">
+        <path d="M-15 8 Q-17 -20 0 -28 Q17 -20 15 8 Q0 -4 -15 8Z"/>
+      </g>
+      <g transform="translate(94,-40) scale(0.95)">
+        <path d="M-15 8 Q-17 -20 0 -28 Q17 -20 15 8 Q0 -4 -15 8Z"/>
+      </g>
+    </g>
+
+    <g>
+      <circle cx="-16" cy="-118" r="38" fill="#5C4534" opacity="0.12"/>
+      <circle cx="-16" cy="-118" r="35" fill="#9C3B49"/>
+      <circle cx="-16" cy="-123" r="22" fill="#7A2331"/>
+      <circle cx="-16" cy="-126" r="10" fill="#571622"/>
+
+      <circle cx="6" cy="-158" r="40" fill="#5C4534" opacity="0.12"/>
+      <circle cx="6" cy="-158" r="37" fill="#9C3B49"/>
+      <circle cx="6" cy="-163" r="23" fill="#7A2331"/>
+      <circle cx="6" cy="-166" r="10" fill="#571622"/>
+
+      <circle cx="24" cy="-116" r="34" fill="#5C4534" opacity="0.12"/>
+      <circle cx="24" cy="-116" r="31" fill="#9C3B49"/>
+      <circle cx="24" cy="-120" r="19" fill="#7A2331"/>
+      <circle cx="24" cy="-122" r="8" fill="#571622"/>
+
+      <circle cx="-46" cy="-86" r="27" fill="#9C3B49"/>
+      <circle cx="-46" cy="-89" r="15" fill="#7A2331"/>
+      <circle cx="52" cy="-88" r="27" fill="#9C3B49"/>
+      <circle cx="52" cy="-91" r="15" fill="#7A2331"/>
+
+      <path d="M-58 -76 q-18 -8 -13 -30" fill="none" stroke="#5C4534" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M62 -76 q18 -8 13 -30" fill="none" stroke="#5C4534" stroke-width="3.5" stroke-linecap="round"/>
+    </g>
+    <g fill="none" stroke="#C9A876" stroke-width="1" opacity="0.5">
+      <path d="M-150 40 Q-140 20 -110 26"/>
+      <path d="M150 40 Q140 20 110 26"/>
+    </g>
+  </g>
+</svg>
